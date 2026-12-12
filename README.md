@@ -19,4 +19,4 @@ pnpm build
 
 推送到 `main` 分支后，GitHub Actions 会自动构建并发布到：
 
-https://luvcattt.github.io/Luvcatt/
+https://luvcattt.cn/
