@@ -983,13 +983,10 @@ export default function AeroShards({
   dpr = 2,
   className = '',
   style,
-  onReady,
   onError
 }) {
   const containerRef = useRef(null);
-  const onReadyRef = useRef(onReady);
   const onErrorRef = useRef(onError);
-  onReadyRef.current = onReady;
   onErrorRef.current = onError;
 
   const settings = {
@@ -1033,7 +1030,6 @@ export default function AeroShards({
     let disposed = false;
     let gpu = null;
     let raf = 0;
-    let firstFrame = true;
     const cleanups = [];
 
     const fail = error => {
@@ -2135,10 +2131,6 @@ export default function AeroShards({
         if (state.quiet > 30) return;
         resize();
         render(s, dt, reduced);
-        if (firstFrame) {
-          firstFrame = false;
-          onReadyRef.current?.();
-        }
       };
 
       const local = event => {

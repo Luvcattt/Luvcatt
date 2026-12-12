@@ -9,7 +9,6 @@ const EXIT_DURATION = 460
 function IntroLoader({ onComplete }) {
   const [progress, setProgress] = useState(0)
   const [leaving, setLeaving] = useState(false)
-  const [aeroReady, setAeroReady] = useState(false)
   const completeRef = useRef(onComplete)
 
   useEffect(() => {
@@ -45,34 +44,32 @@ function IntroLoader({ onComplete }) {
   return (
     <div className={`intro-loader ${leaving ? 'is-leaving' : ''}`} role="status" aria-label="作品集正在加载">
       <div className="intro-loader-grid" aria-hidden="true" />
-      <div className={`intro-aero-shards ${aeroReady ? 'is-ready' : ''}`} aria-hidden="true">
+      <div className="intro-aero-shards" aria-hidden="true">
         <AeroShards
           shardColor="#8f64b0"
-          accentColor="#e4b8ff"
+          accentColor="#d8a8ea"
           backgroundColor="transparent"
           placement="full"
           material="glass"
           markers="plus"
-          count={1150}
-          shardSize={1.08}
-          spread={1.08}
+          count={1000}
+          shardSize={1}
+          spread={1}
           twist={1}
-          billow={1.05}
-          speed={1.12}
-          scale={1.04}
-          depthOfField={0.78}
-          glow={0.68}
+          billow={0.9}
+          speed={0.6}
+          scale={1}
+          depthOfField={0.65}
+          glow={0.3}
           grain={0.04}
-          vignette={0.36}
+          vignette={0.32}
           intro={false}
           mouseInteraction={false}
           pulseOnClick={false}
           holdToGather={false}
           dpr={1}
-          onReady={() => setAeroReady(true)}
         />
       </div>
-      <div className="intro-aero-ignition" aria-hidden="true" />
       <div className="intro-loader-shell">
         <div className="intro-loader-topline">
           <span>LIN JIAN / VISUAL</span>
