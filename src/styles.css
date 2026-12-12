@@ -30,7 +30,7 @@ img, video { display: block; max-width: 100%; }
 .intro-loader::before { content: ''; position: absolute; z-index: -2; inset: 0; background: radial-gradient(circle at 50% 44%, rgba(162,115,204,.2), transparent 30%), radial-gradient(circle at 50% 50%, rgba(111,55,143,.16), transparent 58%), linear-gradient(145deg, #1c0d26, #0d0612 72%); }
 .intro-loader::after { content: ''; position: absolute; z-index: 1; inset: 0; background: linear-gradient(180deg, transparent 70%, rgba(0,0,0,.26)), repeating-linear-gradient(0deg, rgba(255,255,255,.018) 0 1px, transparent 1px 4px); pointer-events: none; }
 .intro-loader-grid { position: absolute; z-index: 1; inset: 0; opacity: .14; background-image: linear-gradient(to right, transparent calc(100% - 1px), rgba(231,207,243,.32) 1px), linear-gradient(to bottom, transparent calc(100% - 1px), rgba(231,207,243,.18) 1px); background-size: calc(100% / 12) 100%, 100% 25%; mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
-.intro-web-threads { position: absolute; z-index: 0; inset: -7% -3%; opacity: .72; pointer-events: none; mix-blend-mode: screen; mask-image: radial-gradient(ellipse 92% 76% at 50% 50%, #000 25%, rgba(0,0,0,.82) 55%, transparent 100%); }
+.intro-aero-shards { position: absolute; z-index: 0; inset: 0; opacity: .58; pointer-events: none; filter: saturate(.88) brightness(.9); mix-blend-mode: screen; }
 .intro-loader-shell { position: relative; z-index: 2; width: min(920px, calc(100% - 64px)); min-height: min(760px, calc(100svh - 64px)); display: grid; grid-template-rows: auto 1fr auto; }
 .intro-loader-topline { display: flex; align-items: center; justify-content: space-between; padding-top: 10px; color: rgba(246,233,251,.5); font-size: 9px; letter-spacing: .2em; }
 .intro-electric-stage { position: relative; width: min(500px, 54vw); height: min(500px, 54vw); min-width: 290px; min-height: 290px; align-self: center; justify-self: center; }
@@ -54,7 +54,7 @@ img, video { display: block; max-width: 100%; }
 
 @media (max-width: 640px) {
   .intro-loader-shell { width: calc(100% - 36px); min-height: calc(100svh - 36px); }
-  .intro-web-threads { inset: -2% -30%; opacity: .62; transform: rotate(7deg); }
+  .intro-aero-shards { inset: 0; opacity: .52; }
   .intro-loader-topline span:last-child { display: none; }
   .intro-electric-stage { width: min(390px, 90vw); height: min(390px, 90vw); min-width: 270px; min-height: 270px; }
   .intro-progress-copy strong { min-width: 90px; }

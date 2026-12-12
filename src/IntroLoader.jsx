@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import ElectricLogo from './ElectricLogo.jsx'
-import WebThreads from './WebThreads.jsx'
+import AeroShards from './AeroShards.jsx'
 import { assetUrl } from './publicPath.js'
 
 const LOAD_DURATION = 2000
@@ -44,35 +44,30 @@ function IntroLoader({ onComplete }) {
   return (
     <div className={`intro-loader ${leaving ? 'is-leaving' : ''}`} role="status" aria-label="作品集正在加载">
       <div className="intro-loader-grid" aria-hidden="true" />
-      <div className="intro-web-threads" aria-hidden="true">
-        <WebThreads
-          colors={['#4b245f', '#a273cc', '#f0cfff']}
-          coreColor="#fff7ff"
+      <div className="intro-aero-shards" aria-hidden="true">
+        <AeroShards
+          shardColor="#8f64b0"
+          accentColor="#d8a8ea"
           backgroundColor="transparent"
-          threadCount={8}
-          speed={0.28}
-          frequency={3.6}
-          spread={0.22}
-          taper={0.9}
-          position={0.5}
-          pinch={0.5}
-          nodes={2}
-          angle={-8}
-          glow={0.08}
-          falloff={0.72}
-          thickness={1}
-          brightness={0.5}
-          opacity={0.72}
-          depth={0.42}
-          pulses={0.5}
-          mirror
-          shimmer
-          fade={0.62}
-          grain={0.03}
-          intro
+          placement="full"
+          material="glass"
+          markers="plus"
+          count={1000}
+          shardSize={1}
+          spread={1}
+          twist={1}
+          billow={0.9}
+          speed={0.6}
+          scale={1}
+          depthOfField={0.65}
+          glow={0.3}
+          grain={0.04}
+          vignette={0.32}
+          intro={false}
           mouseInteraction={false}
           pulseOnClick={false}
-          dpr={1.4}
+          holdToGather={false}
+          dpr={1}
         />
       </div>
       <div className="intro-loader-shell">
